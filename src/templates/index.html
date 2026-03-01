@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Face Recognition Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Multi-Person Face Recognition System</h1>
+</header>
+
+<!-- VIDEO SECTION -->
+<div class="gallery_container">
+    <div class="gallery">
+        <span class="badge">RAW FEED</span>
+        <img src="{{ url_for('video_raw') }}">
+    </div>
+
+    <div class="gallery">
+        <span class="badge processed">PROCESSED</span>
+        <img src="{{ url_for('video_processed') }}">
+    </div>
+</div>
+
+<!-- CONTROLS -->
+<div class="operations_wrapper">
+<form id="myform" enctype="multipart/form-data">
+
+<div class="btn">
+
+    <div class="card">
+        <input type="file" name="video" id="video">
+        <button type="button" onclick="upload_file()">
+            Upload Video <i class="ri-video-upload-fill"></i>
+        </button>
+    </div>
+
+    <div class="card">
+        <button type="button" onclick="video_inference()">
+            Inference on Video <i class="ri-movie-2-fill"></i>
+        </button>
+    </div>
+
+    <div class="card">
+        <input type="text" id="ip_address_textbox"
+               value="http://192.168.12.10:4747/video">
+        <button type="button" onclick="live_inference()">
+            Live Inference <i class="ri-settings-4-fill"></i>
+        </button>
+    </div>
+
+    <div class="card">
+        <button type="button" onclick="download_file()">
+            Download Report <i class="ri-file-download-fill"></i>
+        </button>
+    </div>
+
+    <div class="card email">
+        <input type="email" id="alert_email_textbox"
+               value="support.ai@giindia.com">
+        <label class="toggle">
+            <input type="checkbox" id="alert_email_checkbox">
+            <span class="slider"></span>
+            <span class="label">Send Alert</span>
+        </label>
+    </div>
+
+</div>
+</form>
+</div>
+
+<!-- JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

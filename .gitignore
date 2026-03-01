@@ -1,0 +1,71 @@
+# ---------------- Python ----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# ---------------- Virtual Environment ----------------
+myenv/
+venv/
+env/
+ENV/
+
+# ---------------- Dataset / Training Data ----------------
+data/
+dataset/
+*.csv
+*.h5
+*.dat
+*.npy
+*.npz
+*.pickle
+*.pkl
+
+# ---------------- Face Recognition Models ----------------
+dlib_face_recognition_resnet_model_v1.dat
+shape_predictor_68_face_landmarks.dat
+
+# ---------------- Logs & Reports ----------------
+logs/
+src/logs/
+reports/
+src/reports/
+*.log
+
+# ---------------- OS files ----------------
+.DS_Store
+Thumbs.db
+
+# ---------------- IDE ----------------
+.vscode/
+.idea/
+
+# ---------------- Secrets / Credentials ----------------
+client_secrets.json
+*.json.key
+*.pem
+*.crt
+*.p12
+
+# ---------------- Email / Scheduler Generated ----------------
+sent_emails/
+attachments/
+
+# ---------------- Uploads ----------------
+uploads/
+temp/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+
+# ---------------- Build / cache ----------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------- Jupyter ----------------
+.ipynb_checkpoints/
